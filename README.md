@@ -1,2 +1,2 @@
 # trexnaamhaimera
-owner is me
+owner is mannu
